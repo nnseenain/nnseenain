@@ -17,7 +17,7 @@ I love London, I’ve been a founding engineer at two startups and I’ve talked
 
 I use this GitHub profile primarily for development on [London TypeScript's repos](https://github.com/londontypescript). They're brand new and I'm working on them right now so go have a good look around today, contributors will be invited once the platforms are ready.
 
-<br clear="left">
+<br clear="left"><br>
 
 But it's not just tech, in my spare time I like hosting walking tours around central London, playing some weekly badminton and am even currently writing a nine-narrative novel!
 

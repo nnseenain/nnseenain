@@ -19,10 +19,6 @@ I use this GitHub profile primarily for development on [London TypeScript's repo
 
 <br clear="left">
 
-<img src="nnsee-write-a.svg" align="right" width="164" alt="Nnsée at a desk with an open book, pencil to his lips, thinking">
-
 But it's not just tech, in my spare time I like hosting walking tours around central London, playing some weekly badminton and am even currently writing a nine-narrative novel!
 
 Feel free to connect with me on my [LinkedIn](https://www.linkedin.com/in/nnain/) or [Meetup profile](https://www.meetup.com/members/321945472/) 🙂
-
-<br clear="right">
